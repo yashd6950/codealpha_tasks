@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+          <link rel="preconnect" href="https://fonts.googleapis.com">
+          <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+          
+          <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <title>Image Gallery</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+    
+    <header>
+        <h1>Image Gallery</h1>
+        <p>Explore Beautiful Images</p>
+    </header>
+
+    <!-- Filter Buttons -->
+
+    <div class="buttons">
+
+        <button class="active" data-filter="all">All</button>
+    
+        <button data-filter="nature">Nature</button>
+    
+        <button data-filter="city">City</button>
+    
+        <button data-filter="animals">Animals</button>
+    
+    </div>
+
+<div class="gallery">
+
+    <img src="images/nature1.jpg" data-category="nature" alt="Nature">
+    <img src="images/nature2.jpg" data-category="nature" alt="Nature">
+
+    <img src="images/animal1.jpg" data-category="animals" alt="Animal">
+<img src="images/animal2.jpg" data-category="animals" alt="Animal">
+
+    <img src="images/city1.jpg" data-category="city" alt="City">
+    <img src="images/city2.jpg" data-category="city" alt="City">
+
+</div>
+
+<!-- Lightbox -->
+
+<div class="lightbox">
+
+    <span class="close">&times;</span>
+
+    <button class="prev">&#10094;</button>
+
+    <img class="lightbox-image" src="" alt="">
+
+    <button class="next">&#10095;</button>
+
+</div>
+<footer>
+
+    <p>© 2026 Image Gallery | Created by Yash Dwivedi</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
